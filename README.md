@@ -14,4 +14,4 @@ src/com/piyansh/inspector/
 
 ## Author
 
-**Piyansh** - First year IT Student  
+**Piyansh Shukla** - First year IT Student  
